@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T15:45:33.100965+00:00",
-  "fromDate": "2026-11-28",
-  "toDate": "2026-12-12",
+  "generatedAt": "2026-11-29T15:47:16.375195+00:00",
+  "fromDate": "2026-11-29",
+  "toDate": "2026-12-13",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,24 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "NAZA - Panorama de actualidad",
-          "date": "2026-11-28",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53719-DETALLE_EVENTO"
-        },
-        {
-          "movie": "PRIMER PREMIO REALIZADORES MURCIANOS",
-          "date": "2026-11-28",
-          "time": "20:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53717-DETALLE_EVENTO"
-        },
         {
           "movie": "HISPANOAÉRICA, CANTO DE VIDA Y ESPERANZA - Del lienzo...",
           "date": "2026-11-29",
@@ -353,25 +335,20 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53659-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LA VAQUILLA - Centenario Azcona",
+          "date": "2026-12-13",
+          "time": "20:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53674-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "NAZA - Panorama de actualidad": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184162&nombre=naza_res_300.jpg",
-      "overview": "Rodada por la noche en los tejados de Tel Aviv, la película revela con todo detalle los mecanismos que hay detrás del asesinato en masa y deliberado de civiles palestinos en Gaza por parte de las tropas de Israel. Naza es la palabra utilizada por el ejército israelí para denominar a las víctimas civiles como 'daños colaterales'. Documental de parte del equipo de 'No Man's Land', producido por el cineasta Jonathan Glazer y su productor James Wilson, ambos responsables de 'La zona de interés'.",
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "PRIMER PREMIO REALIZADORES MURCIANOS": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184220&nombre=El_viento_res_300.jpg",
-      "overview": "Su tercer documental, “El viento que golpea mi ventana” (2025), surge a partir de la frase inscrita en el epitafio de su bisabuelo paterno. La película tuvo su estreno mundial en la Sección Oficial del Festival Punto de Vista y fue reconocida con el Premio al Mejor Cortometraje otorgado por el jurado tanto en Abycine como en el D'A Festival de Cinema de Barcelona. Además, ha sido seleccionada en festivales como el Festival Internacional de Cine de Las Palmas de Gran Canaria (Panorama España), Intersección (Galicia) y el Festival Jóvenes Realizadores de Granada, entre otros.",
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "HISPANOAÉRICA, CANTO DE VIDA Y ESPERANZA - Del lienzo...": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184056&nombre=hispanoamerica_res_300.jpg",
       "overview": null,
