@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T15:47:16.375195+00:00",
-  "fromDate": "2026-11-29",
-  "toDate": "2026-12-13",
+  "generatedAt": "2026-11-30T19:38:17.300079+00:00",
+  "fromDate": "2026-11-30",
+  "toDate": "2026-12-14",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,24 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "HISPANOAÉRICA, CANTO DE VIDA Y ESPERANZA - Del lienzo...",
-          "date": "2026-11-29",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53605-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL EVANGELIO DE LAS MARAVILLAS - Centenario Paco R...",
-          "date": "2026-11-29",
-          "time": "20:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53606-DETALLE_EVENTO"
-        },
         {
           "movie": "WE THE HISPANOS - Del lienzo a la pantalla",
           "date": "2026-12-01",
@@ -349,20 +331,6 @@
     }
   ],
   "movies": {
-    "HISPANOAÉRICA, CANTO DE VIDA Y ESPERANZA - Del lienzo...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184056&nombre=hispanoamerica_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL EVANGELIO DE LAS MARAVILLAS - Centenario Paco R...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184057&nombre=el_evangelio_de_las_maravillas_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "WE THE HISPANOS - Del lienzo a la pantalla": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184058&nombre=we_the_hispanos_res_300.jpg",
       "overview": null,
