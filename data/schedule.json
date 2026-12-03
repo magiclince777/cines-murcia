@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T03:20:41.227427+00:00",
-  "fromDate": "2026-12-02",
-  "toDate": "2026-12-16",
+  "generatedAt": "2026-12-03T08:02:04.869949+00:00",
+  "fromDate": "2026-12-03",
+  "toDate": "2026-12-17",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,24 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "GRANDES ALMACENES - De Sica",
-          "date": "2026-12-02",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53609-DETALLE_EVENTO"
-        },
-        {
-          "movie": "UNA HISTORIA EGIPCIA - Centenario Youssef Chahine",
-          "date": "2026-12-02",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53610-DETALLE_EVENTO"
-        },
         {
           "movie": "ESTACIÓN CENTRAL - Centenario Youssef Chahine - CA...",
           "date": "2026-12-03",
@@ -202,13 +184,13 @@
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53648-DETALLE_EVENTO"
         },
         {
-          "movie": "MEDIHA - Amnistía internacional",
+          "movie": "A 200 METROS - Amnistía Internacional",
           "date": "2026-12-09",
           "time": "18:30",
           "duration": null,
           "rating": "?",
           "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53649-DETALLE_EVENTO"
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53731-DETALLE_EVENTO"
         },
         {
           "movie": "NACIDA EN VIERNES - Ciclo De Sica",
@@ -344,25 +326,47 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53678-DETALLE_EVENTO"
+        },
+        {
+          "movie": "ANNIE HALL - Ciclo Diane Keaton - CARTAGENA",
+          "date": "2026-12-17",
+          "time": "18:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala única",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53565-DETALLE_EVENTO"
+        },
+        {
+          "movie": "ODESSA... ODESSA! - La voz de Medio Oriente",
+          "date": "2026-12-17",
+          "time": "18:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53679-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LOS ÚLTIMOS FAREROS - Cine y trabajo",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53680-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LA SIRÈNE - La voz de Medio Oriente",
+          "date": "2026-12-17",
+          "time": "20:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53681-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "GRANDES ALMACENES - De Sica": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184059&nombre=i_grandi_magazzini_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "UNA HISTORIA EGIPCIA - Centenario Youssef Chahine": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184060&nombre=hadduta_misriya_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "ESTACIÓN CENTRAL - Centenario Youssef Chahine - CA...": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183886&nombre=bab_el_hadid_gare_centrale_res_300.jpg",
       "overview": null,
@@ -475,8 +479,8 @@
       "genres": [],
       "year": null
     },
-    "MEDIHA - Amnistía internacional": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184126&nombre=mediha_res_300.jpg",
+    "A 200 METROS - Amnistía Internacional": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184240&nombre=200_meters_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
@@ -561,6 +565,34 @@
     },
     "MADAME DE... - De Sica": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184172&nombre=madame_de_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "ANNIE HALL - Ciclo Diane Keaton - CARTAGENA": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_171912&nombre=annie_hall-152977746-large_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "ODESSA... ODESSA! - La voz de Medio Oriente": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184173&nombre=odessa_odessa_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LOS ÚLTIMOS FAREROS - Cine y trabajo": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183989&nombre=los_ultimos_fareros_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LA SIRÈNE - La voz de Medio Oriente": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184174&nombre=la_sirene_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
