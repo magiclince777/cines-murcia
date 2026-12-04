@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T08:02:04.869949+00:00",
-  "fromDate": "2026-12-03",
-  "toDate": "2026-12-17",
+  "generatedAt": "2026-12-04T15:13:54.010862+00:00",
+  "fromDate": "2026-12-04",
+  "toDate": "2026-12-18",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,33 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "ESTACIÓN CENTRAL - Centenario Youssef Chahine - CA...",
-          "date": "2026-12-03",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala única",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53563-DETALLE_EVENTO"
-        },
-        {
-          "movie": "SUEÑOS DE SEDUCTOR - Diane Keaton por Woody Allen",
-          "date": "2026-12-03",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53619-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL DESTINO - Centenario Youssef Chahine",
-          "date": "2026-12-03",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53620-DETALLE_EVENTO"
-        },
         {
           "movie": "MISTERIOSO ASESINATO EN MANHATTAN - Diane Keaton por...",
           "date": "2026-12-04",
@@ -362,32 +335,38 @@
           "rating": "?",
           "sala": "Sala B",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53681-DETALLE_EVENTO"
+        },
+        {
+          "movie": "PAN, AMOR Y FANTASÍA - De Sica",
+          "date": "2026-12-18",
+          "time": "18:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53682-DETALLE_EVENTO"
+        },
+        {
+          "movie": "¡AY, CARMELA! - Centenario Azcona",
+          "date": "2026-12-18",
+          "time": "20:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53683-DETALLE_EVENTO"
+        },
+        {
+          "movie": "HOWARD, UN NUEVO HÉROE - Nostalgia Ochentera",
+          "date": "2026-12-18",
+          "time": "23:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53684-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "ESTACIÓN CENTRAL - Centenario Youssef Chahine - CA...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183886&nombre=bab_el_hadid_gare_centrale_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "SUEÑOS DE SEDUCTOR - Diane Keaton por Woody Allen": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184094&nombre=play_it_again_sam_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL DESTINO - Centenario Youssef Chahine": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184095&nombre=al_massir_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "MISTERIOSO ASESINATO EN MANHATTAN - Diane Keaton por...": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183632&nombre=manhattan_murder_mystery_res_300.jpg",
       "overview": null,
@@ -593,6 +572,20 @@
     },
     "LA SIRÈNE - La voz de Medio Oriente": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184174&nombre=la_sirene_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "PAN, AMOR Y FANTASÍA - De Sica": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184178&nombre=pane_amore_e_fantasia_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "HOWARD, UN NUEVO HÉROE - Nostalgia Ochentera": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184179&nombre=howard_the_duck_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
