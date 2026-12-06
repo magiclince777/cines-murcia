@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T15:52:06.581213+00:00",
-  "fromDate": "2026-12-05",
-  "toDate": "2026-12-19",
+  "generatedAt": "2026-12-06T15:53:50.318405+00:00",
+  "fromDate": "2026-12-06",
+  "toDate": "2026-12-20",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,42 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "MARACUDA - Filmo en familia",
-          "date": "2026-12-05",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53638-DETALLE_EVENTO"
-        },
-        {
-          "movie": "NACIDA EN VIERNES - Ciclo De Sica",
-          "date": "2026-12-05",
-          "time": "19:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53639-DETALLE_EVENTO"
-        },
-        {
-          "movie": "NOBLEZA BATURRA - Centenario del Lyceum Club Femen...",
-          "date": "2026-12-05",
-          "time": "19:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53640-DETALLE_EVENTO"
-        },
-        {
-          "movie": "AKIRA - Buzón de sugerencias",
-          "date": "2026-12-05",
-          "time": "21:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53641-DETALLE_EVENTO"
-        },
         {
           "movie": "LEGENT - Nostalgia ochentera",
           "date": "2026-12-06",
@@ -362,27 +326,31 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53687-DETALLE_EVENTO"
+        },
+        {
+          "movie": "ANNIE HALL - Diane Keaton por Woody Allen",
+          "date": "2026-12-20",
+          "time": "18:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53688-DETALLE_EVENTO"
+        },
+        {
+          "movie": "EL ESPEJO ROTO - La dama del crimen",
+          "date": "2026-12-20",
+          "time": "19:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53689-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "MARACUDA - Filmo en familia": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184120&nombre=marakuda_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "NACIDA EN VIERNES - Ciclo De Sica": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184121&nombre=teresa_venerdi_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "NOBLEZA BATURRA - Centenario del Lyceum Club Femen...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184122&nombre=nobleza_baturra_res_300.jpg",
+    "LEGENT - Nostalgia ochentera": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184123&nombre=legend_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
@@ -390,13 +358,6 @@
     },
     "AKIRA - Buzón de sugerencias": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_161457&nombre=akira-557684565-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LEGENT - Nostalgia ochentera": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184123&nombre=legend_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
@@ -439,6 +400,13 @@
     },
     "A 200 METROS - Amnistía Internacional": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184240&nombre=200_meters_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "NACIDA EN VIERNES - Ciclo De Sica": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184121&nombre=teresa_venerdi_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
@@ -586,6 +554,20 @@
     },
     "LOVE ACTUALLY Buzón de sugerencias": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_177498&nombre=love_actually-840408587-large_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "ANNIE HALL - Diane Keaton por Woody Allen": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_171912&nombre=annie_hall-152977746-large_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "EL ESPEJO ROTO - La dama del crimen": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184181&nombre=the_mirror_crack_d_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
