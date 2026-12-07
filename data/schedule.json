@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T15:53:50.318405+00:00",
-  "fromDate": "2026-12-06",
-  "toDate": "2026-12-20",
+  "generatedAt": "2026-12-07T20:04:19.425854+00:00",
+  "fromDate": "2026-12-07",
+  "toDate": "2026-12-21",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,24 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "LEGENT - Nostalgia ochentera",
-          "date": "2026-12-06",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53642-DETALLE_EVENTO"
-        },
-        {
-          "movie": "AKIRA - Buzón de sugerencias",
-          "date": "2026-12-06",
-          "time": "19:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53643-DETALLE_EVENTO"
-        },
         {
           "movie": "LA ÚLTIMA NOCHE DE BORIS GRUSHENKO - Ciclo Diane K...",
           "date": "2026-12-07",
@@ -344,25 +326,38 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53689-DETALLE_EVENTO"
+        },
+        {
+          "movie": "EL GENERAL DE LA ROVERE - De Sica",
+          "date": "2026-12-21",
+          "time": "18:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53690-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LA BELLA DURMIENTE - Pantalla en danza",
+          "date": "2026-12-21",
+          "time": "19:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53691-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LA NIÑA DE TUS OJOS - Centenario Azcona",
+          "date": "2026-12-21",
+          "time": "20:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53692-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "LEGENT - Nostalgia ochentera": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184123&nombre=legend_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "AKIRA - Buzón de sugerencias": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_161457&nombre=akira-557684565-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "LA ÚLTIMA NOCHE DE BORIS GRUSHENKO - Ciclo Diane K...": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184124&nombre=love_and_death_res_300.jpg",
       "overview": null,
@@ -568,6 +563,27 @@
     },
     "EL ESPEJO ROTO - La dama del crimen": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184181&nombre=the_mirror_crack_d_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "EL GENERAL DE LA ROVERE - De Sica": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184182&nombre=il_generale_della_rovere_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LA BELLA DURMIENTE - Pantalla en danza": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184183&nombre=la-bella-durmiente-05_res_300.jpg",
+      "overview": "La historia más poderosa del ballet clásico sobre amor, traición y perdón regresa al escenario del Royal Opera House. Durante una cacería, el príncipe Sigfrido se encuentra con una bandada de cisnes. Uno de ellos se transforma en la hermosa Odette, y él queda inmediatamente cautivado. Pero Odette está atrapada por un hechizo que la mantiene como cisne durante el día.",
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LA NIÑA DE TUS OJOS - Centenario Azcona": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184184&nombre=la_nina_de_tus_ojos_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
