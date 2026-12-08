@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T20:04:19.425854+00:00",
-  "fromDate": "2026-12-07",
-  "toDate": "2026-12-21",
+  "generatedAt": "2026-12-08T18:56:34.266528+00:00",
+  "fromDate": "2026-12-08",
+  "toDate": "2026-12-22",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,24 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "LA ÚLTIMA NOCHE DE BORIS GRUSHENKO - Ciclo Diane K...",
-          "date": "2026-12-07",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53644-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LA VAQUILLA - Centenario Azcona",
-          "date": "2026-12-07",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53645-DETALLE_EVENTO"
-        },
         {
           "movie": "EXPLORADORES - Filmo en familia",
           "date": "2026-12-08",
@@ -353,25 +335,38 @@
           "rating": "?",
           "sala": "Sala B",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53692-DETALLE_EVENTO"
+        },
+        {
+          "movie": "¡Qué bello es vivir! - Buzón de sugerencias",
+          "date": "2026-12-22",
+          "time": "18:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53693-DETALLE_EVENTO"
+        },
+        {
+          "movie": "CARNE DE FIERAS - Centenario del Lyceum Club Femen...",
+          "date": "2026-12-22",
+          "time": "19:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53694-DETALLE_EVENTO"
+        },
+        {
+          "movie": "TIRANO BANDERAS - Centenario Azcona",
+          "date": "2026-12-22",
+          "time": "20:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53695-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "LA ÚLTIMA NOCHE DE BORIS GRUSHENKO - Ciclo Diane K...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184124&nombre=love_and_death_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LA VAQUILLA - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_175456&nombre=la_vaquilla-561240437-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "EXPLORADORES - Filmo en familia": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184125&nombre=explorers_res_300.jpg",
       "overview": null,
@@ -458,6 +453,13 @@
     },
     "CITA CON LA MUERTE - Ciclo La dama del crimen": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184132&nombre=appointment_with_death_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LA VAQUILLA - Centenario Azcona": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_175456&nombre=la_vaquilla-561240437-large_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
@@ -584,6 +586,27 @@
     },
     "LA NIÑA DE TUS OJOS - Centenario Azcona": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184184&nombre=la_nina_de_tus_ojos_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "¡Qué bello es vivir! - Buzón de sugerencias": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_177053&nombre=it_s_a_wonderful_life-564593017-large_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "CARNE DE FIERAS - Centenario del Lyceum Club Femen...": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184185&nombre=carne_de_fieras_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "TIRANO BANDERAS - Centenario Azcona": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184186&nombre=tirano_banderas_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
