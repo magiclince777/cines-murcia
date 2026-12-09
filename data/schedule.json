@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T18:56:34.266528+00:00",
-  "fromDate": "2026-12-08",
-  "toDate": "2026-12-22",
+  "generatedAt": "2026-12-09T21:31:36.913542+00:00",
+  "fromDate": "2026-12-09",
+  "toDate": "2026-12-23",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,33 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "EXPLORADORES - Filmo en familia",
-          "date": "2026-12-08",
-          "time": "17:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53646-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL DORMILÓN - Ciclo Diane Keaton",
-          "date": "2026-12-08",
-          "time": "19:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53647-DETALLE_EVENTO"
-        },
-        {
-          "movie": "ASI EN EL CIELO COMO EN LA TIERRA - Centenario Paco...",
-          "date": "2026-12-08",
-          "time": "21:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53648-DETALLE_EVENTO"
-        },
         {
           "movie": "A 200 METROS - Amnistía Internacional",
           "date": "2026-12-09",
@@ -112,6 +85,15 @@
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53653-DETALLE_EVENTO"
         },
         {
+          "movie": "LOS MEJORES AÑOS DE NUESTRA VIDA",
+          "date": "2026-12-11",
+          "time": "20:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53737-DETALLE_EVENTO"
+        },
+        {
           "movie": "TRASTORNADO - Madrugada sangrienta",
           "date": "2026-12-11",
           "time": "22:45",
@@ -157,12 +139,21 @@
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53659-DETALLE_EVENTO"
         },
         {
+          "movie": "200 VIDAS, PACO RABAL",
+          "date": "2026-12-13",
+          "time": "18:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53738-DETALLE_EVENTO"
+        },
+        {
           "movie": "LA VAQUILLA - Centenario Azcona",
           "date": "2026-12-13",
           "time": "20:00",
           "duration": null,
           "rating": "?",
-          "sala": "Sala A",
+          "sala": "Sala B",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53674-DETALLE_EVENTO"
         },
         {
@@ -362,32 +353,29 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53695-DETALLE_EVENTO"
+        },
+        {
+          "movie": "EL OTRO - Centenario Youssef Chahine",
+          "date": "2026-12-23",
+          "time": "18:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53696-DETALLE_EVENTO"
+        },
+        {
+          "movie": "PLÁCIDO - Centenario Azcona",
+          "date": "2026-12-23",
+          "time": "20:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53697-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "EXPLORADORES - Filmo en familia": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184125&nombre=explorers_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL DORMILÓN - Ciclo Diane Keaton": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_177587&nombre=EL_DORMILON_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "ASI EN EL CIELO COMO EN LA TIERRA - Centenario Paco...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_173436&nombre=asi_en_el_cielo_como_en_la_tierra-267562700-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "A 200 METROS - Amnistía Internacional": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184240&nombre=200_meters_res_300.jpg",
       "overview": null,
@@ -430,6 +418,17 @@
       "genres": [],
       "year": null
     },
+    "LOS MEJORES AÑOS DE NUESTRA VIDA": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184249&nombre=los_mejores_anos_de_nuestra_vida_res_300.jpg",
+      "overview": "Tras la Segunda Guerra Mundial (1939-1945), los soldados supervivientes, algunos con taras físicas, regresan a los Estados Unidos. Aunque al principio se les trata como héroes, poco tiempo después comienzan a verse marginados.",
+      "vote_average": 7.7,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Bélica"
+      ],
+      "year": 1946
+    },
     "TRASTORNADO - Madrugada sangrienta": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184129&nombre=deranged_res_300.jpg",
       "overview": null,
@@ -457,6 +456,15 @@
       "vote_average": null,
       "genres": [],
       "year": null
+    },
+    "200 VIDAS, PACO RABAL": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184250&nombre=200_vidas_res_300.jpg",
+      "overview": "Uno de los grandes actores del cine español: galán seductor, hombre sencillo y comprometido, y estrella internacional. La carrera de Francisco Rabal es única. Bajo el gran intérprete descubrimos a un hombre capaz de superar todas las transformaciones de sus tiempos sin perder nunca la conexión con su origen y el empeño por dar voz, cuerpo y alma a las historias que nadie había contado antes. A través de un valioso e inédito archivo personal compuesto de cintas de cassetes, películas caseras de Súper-8, cartas, apariciones en medios, y una puesta en escena cinematográfica que juega entre lo memorial y lo onírico, este documental nos presenta la cartografía de un artista universal y la última reflexión de un hombre ante su propio final.",
+      "vote_average": 8.0,
+      "genres": [
+        "Documental"
+      ],
+      "year": 2026
     },
     "LA VAQUILLA - Centenario Azcona": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_175456&nombre=la_vaquilla-561240437-large_res_300.jpg",
@@ -607,6 +615,20 @@
     },
     "TIRANO BANDERAS - Centenario Azcona": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184186&nombre=tirano_banderas_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "EL OTRO - Centenario Youssef Chahine": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184187&nombre=l_autre_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "PLÁCIDO - Centenario Azcona": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_176930&nombre=PLACIDO_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
