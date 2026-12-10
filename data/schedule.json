@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T21:31:36.913542+00:00",
-  "fromDate": "2026-12-09",
-  "toDate": "2026-12-23",
+  "generatedAt": "2026-12-10T23:19:52.392793+00:00",
+  "fromDate": "2026-12-10",
+  "toDate": "2026-12-24",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,51 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "A 200 METROS - Amnistía Internacional",
-          "date": "2026-12-09",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53731-DETALLE_EVENTO"
-        },
-        {
-          "movie": "NACIDA EN VIERNES - Ciclo De Sica",
-          "date": "2026-12-09",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53650-DETALLE_EVENTO"
-        },
-        {
-          "movie": "CLASSE DE LUTTE - Fotodocam",
-          "date": "2026-12-10",
-          "time": "17:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53724-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LOS ÚLTIMOS FAREROS - Cine y trabajo - CARTAGENA",
-          "date": "2026-12-10",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala única",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53564-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LA LENGUA DE LAS MARIPOSAS - Centenario Azcona",
-          "date": "2026-12-10",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53651-DETALLE_EVENTO"
-        },
         {
           "movie": "EL INMIGRANTE - Youssef Chahine",
           "date": "2026-12-11",
@@ -376,41 +331,6 @@
     }
   ],
   "movies": {
-    "A 200 METROS - Amnistía Internacional": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184240&nombre=200_meters_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "NACIDA EN VIERNES - Ciclo De Sica": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184121&nombre=teresa_venerdi_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "CLASSE DE LUTTE - Fotodocam": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184224&nombre=DOCUMENTAR_EL_CAMBIO_res_300.jpg",
-      "overview": "Primera película realizada por trabajadores del Grupo Medvedkine de Besançon, nacido tras el encuentro de obreros con Chris Marker y con el apoyo de cineastas del entorno del cine militante. A través de la sindicalista Suzanne Zedet, Classe de lutte plantea la autorrepresentación obrera, la creación colectiva y los vínculos entre cine, documento y acción social. Su experiencia abre una pregunta que servirá de hilo conductor al coloquio: ¿qué cambia en el cine documental cuando quienes viven una lucha laboral toman la cámara para contarla?",
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LOS ÚLTIMOS FAREROS - Cine y trabajo - CARTAGENA": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183989&nombre=los_ultimos_fareros_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LA LENGUA DE LAS MARIPOSAS - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_173437&nombre=la_lengua_de_las_mariposas-220234225-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "EL INMIGRANTE - Youssef Chahine": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184128&nombre=al_mohager_res_300.jpg",
       "overview": null,
@@ -452,6 +372,13 @@
     },
     "CITA CON LA MUERTE - Ciclo La dama del crimen": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184132&nombre=appointment_with_death_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LA LENGUA DE LAS MARIPOSAS - Centenario Azcona": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_173437&nombre=la_lengua_de_las_mariposas-220234225-large_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
