@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T23:19:52.392793+00:00",
-  "fromDate": "2026-12-10",
-  "toDate": "2026-12-24",
+  "generatedAt": "2026-12-11T23:50:04.138002+00:00",
+  "fromDate": "2026-12-11",
+  "toDate": "2026-12-25",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,33 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "EL INMIGRANTE - Youssef Chahine",
-          "date": "2026-12-11",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53653-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LOS MEJORES AÑOS DE NUESTRA VIDA",
-          "date": "2026-12-11",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53737-DETALLE_EVENTO"
-        },
-        {
-          "movie": "TRASTORNADO - Madrugada sangrienta",
-          "date": "2026-12-11",
-          "time": "22:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53654-DETALLE_EVENTO"
-        },
         {
           "movie": "TEEN WOLF (De pelo en pecho) - Filmo en familia",
           "date": "2026-12-12",
@@ -331,31 +304,6 @@
     }
   ],
   "movies": {
-    "EL INMIGRANTE - Youssef Chahine": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184128&nombre=al_mohager_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LOS MEJORES AÑOS DE NUESTRA VIDA": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184249&nombre=los_mejores_anos_de_nuestra_vida_res_300.jpg",
-      "overview": "Tras la Segunda Guerra Mundial (1939-1945), los soldados supervivientes, algunos con taras físicas, regresan a los Estados Unidos. Aunque al principio se les trata como héroes, poco tiempo después comienzan a verse marginados.",
-      "vote_average": 7.7,
-      "genres": [
-        "Drama",
-        "Romance",
-        "Bélica"
-      ],
-      "year": 1946
-    },
-    "TRASTORNADO - Madrugada sangrienta": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184129&nombre=deranged_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "TEEN WOLF (De pelo en pecho) - Filmo en familia": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184130&nombre=teen_wolf_res_300.jpg",
       "overview": null,
