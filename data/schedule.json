@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T23:50:04.138002+00:00",
-  "fromDate": "2026-12-11",
-  "toDate": "2026-12-25",
+  "generatedAt": "2026-12-12T22:36:28.386855+00:00",
+  "fromDate": "2026-12-12",
+  "toDate": "2026-12-26",
   "cinemas": [
     {
       "id": "myrtea",
@@ -299,6 +299,33 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53697-DETALLE_EVENTO"
+        },
+        {
+          "movie": "BIG - Filmo en familia",
+          "date": "2026-12-26",
+          "time": "18:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53698-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LOS CAZAFANTASMA - Nostalgia ochentera",
+          "date": "2026-12-26",
+          "time": "19:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53699-DETALLE_EVENTO"
+        },
+        {
+          "movie": "JUNGLA DE CRISTAL - Nostalgia ochentera",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53701-DETALLE_EVENTO"
         }
       ]
     }
@@ -504,6 +531,27 @@
     },
     "PLÁCIDO - Centenario Azcona": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_176930&nombre=PLACIDO_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "BIG - Filmo en familia": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184188&nombre=big_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LOS CAZAFANTASMA - Nostalgia ochentera": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_165052&nombre=ghostbusters_ghost_busters-295077476-large_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "JUNGLA DE CRISTAL - Nostalgia ochentera": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184190&nombre=die_hard_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
