@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T22:36:28.386855+00:00",
-  "fromDate": "2026-12-12",
-  "toDate": "2026-12-26",
+  "generatedAt": "2026-12-13T22:05:20.028921+00:00",
+  "fromDate": "2026-12-13",
+  "toDate": "2026-12-27",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,42 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "TEEN WOLF (De pelo en pecho) - Filmo en familia",
-          "date": "2026-12-12",
-          "time": "17:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53656-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LA MUJER Y EL PELELE - Centenario del Lyceum Club ...",
-          "date": "2026-12-12",
-          "time": "19:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53657-DETALLE_EVENTO"
-        },
-        {
-          "movie": "CITA CON LA MUERTE - Ciclo La dama del crimen",
-          "date": "2026-12-12",
-          "time": "19:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53658-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LA LENGUA DE LAS MARIPOSAS - Centenario Azcona",
-          "date": "2026-12-12",
-          "time": "21:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53659-DETALLE_EVENTO"
-        },
         {
           "movie": "200 VIDAS, PACO RABAL",
           "date": "2026-12-13",
@@ -326,39 +290,38 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53701-DETALLE_EVENTO"
+        },
+        {
+          "movie": "PRETTY WOMAN - Buzón de sugerencias",
+          "date": "2026-12-27",
+          "time": "18:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53702-DETALLE_EVENTO"
+        },
+        {
+          "movie": "PARÍS QUE DUERME / PARÍS 1900 - Clásicos recuperad...",
+          "date": "2026-12-27",
+          "time": "18:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53703-DETALLE_EVENTO"
+        },
+        {
+          "movie": "RAIN MAN - Nostalgia ochentera",
+          "date": "2026-12-27",
+          "time": "20:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53704-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "TEEN WOLF (De pelo en pecho) - Filmo en familia": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184130&nombre=teen_wolf_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LA MUJER Y EL PELELE - Centenario del Lyceum Club ...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184131&nombre=la_femme_et_le_pantin_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "CITA CON LA MUERTE - Ciclo La dama del crimen": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184132&nombre=appointment_with_death_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LA LENGUA DE LAS MARIPOSAS - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_173437&nombre=la_lengua_de_las_mariposas-220234225-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "200 VIDAS, PACO RABAL": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184250&nombre=200_vidas_res_300.jpg",
       "overview": "Uno de los grandes actores del cine español: galán seductor, hombre sencillo y comprometido, y estrella internacional. La carrera de Francisco Rabal es única. Bajo el gran intérprete descubrimos a un hombre capaz de superar todas las transformaciones de sus tiempos sin perder nunca la conexión con su origen y el empeño por dar voz, cuerpo y alma a las historias que nadie había contado antes. A través de un valioso e inédito archivo personal compuesto de cintas de cassetes, películas caseras de Súper-8, cartas, apariciones en medios, y una puesta en escena cinematográfica que juega entre lo memorial y lo onírico, este documental nos presenta la cartografía de un artista universal y la última reflexión de un hombre ante su propio final.",
@@ -552,6 +515,27 @@
     },
     "JUNGLA DE CRISTAL - Nostalgia ochentera": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184190&nombre=die_hard_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "PRETTY WOMAN - Buzón de sugerencias": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184191&nombre=pretty_woman_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "PARÍS QUE DUERME / PARÍS 1900 - Clásicos recuperad...": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184192&nombre=paris_1900_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "RAIN MAN - Nostalgia ochentera": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184193&nombre=rain_man_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
