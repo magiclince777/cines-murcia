@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T22:05:20.028921+00:00",
-  "fromDate": "2026-12-13",
-  "toDate": "2026-12-27",
+  "generatedAt": "2026-12-15T02:28:30.046577+00:00",
+  "fromDate": "2026-12-15",
+  "toDate": "2026-12-29",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,24 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "200 VIDAS, PACO RABAL",
-          "date": "2026-12-13",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53738-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LA VAQUILLA - Centenario Azcona",
-          "date": "2026-12-13",
-          "time": "20:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53674-DETALLE_EVENTO"
-        },
         {
           "movie": "INTERIORES - Diane Keaton por Woody Allen",
           "date": "2026-12-15",
@@ -317,27 +299,65 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53704-DETALLE_EVENTO"
+        },
+        {
+          "movie": "DENTRO DEL LABERINTO - Filmo en familia",
+          "date": "2026-12-28",
+          "time": "17:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53705-DETALLE_EVENTO"
+        },
+        {
+          "movie": "PLÁCIDO - Centenario Azcona",
+          "date": "2026-12-28",
+          "time": "18:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53706-DETALLE_EVENTO"
+        },
+        {
+          "movie": "EL PADRINO - Buzón de sugerencias",
+          "date": "2026-12-28",
+          "time": "19:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53707-DETALLE_EVENTO"
+        },
+        {
+          "movie": "E.T. EL EXTRATERRESTRE - Nostalgia ochentera",
+          "date": "2026-12-29",
+          "time": "17:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53708-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LA NIÑA DE TUS OJOS - Centenario Azcona",
+          "date": "2026-12-29",
+          "time": "18:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53709-DETALLE_EVENTO"
+        },
+        {
+          "movie": "EL PADRINO. PARTE II - Buzón de sugerencias",
+          "date": "2026-12-29",
+          "time": "19:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53710-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "200 VIDAS, PACO RABAL": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184250&nombre=200_vidas_res_300.jpg",
-      "overview": "Uno de los grandes actores del cine español: galán seductor, hombre sencillo y comprometido, y estrella internacional. La carrera de Francisco Rabal es única. Bajo el gran intérprete descubrimos a un hombre capaz de superar todas las transformaciones de sus tiempos sin perder nunca la conexión con su origen y el empeño por dar voz, cuerpo y alma a las historias que nadie había contado antes. A través de un valioso e inédito archivo personal compuesto de cintas de cassetes, películas caseras de Súper-8, cartas, apariciones en medios, y una puesta en escena cinematográfica que juega entre lo memorial y lo onírico, este documental nos presenta la cartografía de un artista universal y la última reflexión de un hombre ante su propio final.",
-      "vote_average": 8.0,
-      "genres": [
-        "Documental"
-      ],
-      "year": 2026
-    },
-    "LA VAQUILLA - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_175456&nombre=la_vaquilla-561240437-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "INTERIORES - Diane Keaton por Woody Allen": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184170&nombre=interiors_res_300.jpg",
       "overview": null,
@@ -536,6 +556,34 @@
     },
     "RAIN MAN - Nostalgia ochentera": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184193&nombre=rain_man_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "DENTRO DEL LABERINTO - Filmo en familia": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184194&nombre=labyrinth_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "EL PADRINO - Buzón de sugerencias": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_166811&nombre=the_godfather-529853536-large_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "E.T. EL EXTRATERRESTRE - Nostalgia ochentera": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184195&nombre=e_t_the_extra_terrestrial_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "EL PADRINO. PARTE II - Buzón de sugerencias": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184196&nombre=the_godfather_part_ii_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
