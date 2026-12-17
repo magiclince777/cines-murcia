@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T17:29:16.418832+00:00",
-  "fromDate": "2026-12-16",
-  "toDate": "2026-12-30",
+  "generatedAt": "2026-12-17T13:39:00.949230+00:00",
+  "fromDate": "2026-12-17",
+  "toDate": "2026-12-31",
   "cinemas": [
     {
       "id": "myrtea",
@@ -30,33 +30,6 @@
         "Sala única"
       ],
       "sessions": [
-        {
-          "movie": "DÍAS DE RADIO - Diane Keaton por Woody Allen",
-          "date": "2026-12-16",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53677-DETALLE_EVENTO"
-        },
-        {
-          "movie": "SUEÑOS RETENIDOS - Mujeres cineastas",
-          "date": "2026-12-16",
-          "time": "19:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53748-DETALLE_EVENTO"
-        },
-        {
-          "movie": "MADAME DE... - De Sica",
-          "date": "2026-12-16",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53678-DETALLE_EVENTO"
-        },
         {
           "movie": "ANNIE HALL - Ciclo Diane Keaton - CARTAGENA",
           "date": "2026-12-17",
@@ -385,27 +358,6 @@
     }
   ],
   "movies": {
-    "DÍAS DE RADIO - Diane Keaton por Woody Allen": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_161315&nombre=dias_de_radio_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "SUEÑOS RETENIDOS - Mujeres cineastas": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184282&nombre=Suenos_retenidos_res_300.jpg",
-      "overview": "\"SUEÑOS RETENIDOS\" es un documental centrado en la figura de la mujer rural como sujeto narrativo y protagonista. La obra aborda, desde una perspectiva crítica y de género, la renuncia o postergación de los proyectos personales, sueños y aspiraciones de muchas mujeres mayores, consecuencia directa de los roles tradicionales de género que las encasillaron en funciones de cuidado y labores domésticas no remuneradas. El documental se articula en torno a testimonios reales que visibilizan cómo el entorno rural y la carga estructural de género condicionan las trayectorias vitales de estas mujeres, relegando sus metas personales al ámbito de lo imposible o lo secundario. No obstante, muchas de ellas conservan vivos esos anhelos, convirtiéndose en ejemplos de resiliencia y resistencia silenciosa.",
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "MADAME DE... - De Sica": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184172&nombre=madame_de_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "ANNIE HALL - Ciclo Diane Keaton - CARTAGENA": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_171912&nombre=annie_hall-152977746-large_res_300.jpg",
       "overview": null,
