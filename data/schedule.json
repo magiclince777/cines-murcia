@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T13:39:00.949230+00:00",
-  "fromDate": "2026-12-17",
-  "toDate": "2026-12-31",
+  "generatedAt": "2026-12-18T13:12:16.822917+00:00",
+  "fromDate": "2026-12-18",
+  "toDate": "2027-01-01",
   "cinemas": [
     {
       "id": "myrtea",
@@ -26,46 +26,9 @@
       "color": "#dc2626",
       "salas": [
         "Sala A",
-        "Sala B",
-        "Sala única"
+        "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "ANNIE HALL - Ciclo Diane Keaton - CARTAGENA",
-          "date": "2026-12-17",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala única",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53565-DETALLE_EVENTO"
-        },
-        {
-          "movie": "ODESSA... ODESSA! - La voz de Medio Oriente",
-          "date": "2026-12-17",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53679-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LOS ÚLTIMOS FAREROS - Cine y trabajo",
-          "date": "2026-12-17",
-          "time": "19:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53680-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LA SIRÈNE - La voz de Medio Oriente",
-          "date": "2026-12-17",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53681-DETALLE_EVENTO"
-        },
         {
           "movie": "PAN, AMOR Y FANTASÍA - De Sica",
           "date": "2026-12-18",
@@ -358,34 +321,6 @@
     }
   ],
   "movies": {
-    "ANNIE HALL - Ciclo Diane Keaton - CARTAGENA": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_171912&nombre=annie_hall-152977746-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "ODESSA... ODESSA! - La voz de Medio Oriente": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184173&nombre=odessa_odessa_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LOS ÚLTIMOS FAREROS - Cine y trabajo": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183989&nombre=los_ultimos_fareros_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LA SIRÈNE - La voz de Medio Oriente": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184174&nombre=la_sirene_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "PAN, AMOR Y FANTASÍA - De Sica": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184178&nombre=pane_amore_e_fantasia_res_300.jpg",
       "overview": null,
