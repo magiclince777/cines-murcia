@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T13:12:16.822917+00:00",
-  "fromDate": "2026-12-18",
-  "toDate": "2027-01-01",
+  "generatedAt": "2026-12-19T12:39:28.620061+00:00",
+  "fromDate": "2026-12-19",
+  "toDate": "2027-01-02",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "PAN, AMOR Y FANTASÍA - De Sica",
-          "date": "2026-12-18",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53682-DETALLE_EVENTO"
-        },
-        {
-          "movie": "¡AY, CARMELA! - Centenario Azcona",
-          "date": "2026-12-18",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53683-DETALLE_EVENTO"
-        },
-        {
-          "movie": "HOWARD, UN NUEVO HÉROE - Nostalgia Ochentera",
-          "date": "2026-12-18",
-          "time": "23:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53684-DETALLE_EVENTO"
-        },
         {
           "movie": "SOLO EN CASA - Filmo en familia",
           "date": "2026-12-19",
@@ -321,27 +294,6 @@
     }
   ],
   "movies": {
-    "PAN, AMOR Y FANTASÍA - De Sica": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184178&nombre=pane_amore_e_fantasia_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "¡AY, CARMELA! - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184171&nombre=ay_carmela_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "HOWARD, UN NUEVO HÉROE - Nostalgia Ochentera": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184179&nombre=howard_the_duck_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "SOLO EN CASA - Filmo en familia": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_176901&nombre=SOLO_EN_CASA_res_300.jpg",
       "overview": null,
