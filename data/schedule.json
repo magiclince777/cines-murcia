@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T12:39:28.620061+00:00",
-  "fromDate": "2026-12-19",
-  "toDate": "2027-01-02",
+  "generatedAt": "2026-12-20T12:45:19.744492+00:00",
+  "fromDate": "2026-12-20",
+  "toDate": "2027-01-03",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "SOLO EN CASA - Filmo en familia",
-          "date": "2026-12-19",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53685-DETALLE_EVENTO"
-        },
-        {
-          "movie": "AZUR Y ASMAR - La voz de Oriente Medio",
-          "date": "2026-12-19",
-          "time": "19:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53686-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LOVE ACTUALLY Buzón de sugerencias",
-          "date": "2026-12-19",
-          "time": "20:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53687-DETALLE_EVENTO"
-        },
         {
           "movie": "ANNIE HALL - Diane Keaton por Woody Allen",
           "date": "2026-12-20",
@@ -294,27 +267,6 @@
     }
   ],
   "movies": {
-    "SOLO EN CASA - Filmo en familia": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_176901&nombre=SOLO_EN_CASA_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "AZUR Y ASMAR - La voz de Oriente Medio": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184180&nombre=azur_et_asmar_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LOVE ACTUALLY Buzón de sugerencias": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_177498&nombre=love_actually-840408587-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "ANNIE HALL - Diane Keaton por Woody Allen": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_171912&nombre=annie_hall-152977746-large_res_300.jpg",
       "overview": null,
