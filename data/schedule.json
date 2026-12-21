@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T12:45:19.744492+00:00",
-  "fromDate": "2026-12-20",
-  "toDate": "2027-01-03",
+  "generatedAt": "2026-12-21T15:58:01.554439+00:00",
+  "fromDate": "2026-12-21",
+  "toDate": "2027-01-04",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,24 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "ANNIE HALL - Diane Keaton por Woody Allen",
-          "date": "2026-12-20",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53688-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL ESPEJO ROTO - La dama del crimen",
-          "date": "2026-12-20",
-          "time": "19:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53689-DETALLE_EVENTO"
-        },
         {
           "movie": "LA BELLA DURMIENTE - Pantalla en danza",
           "date": "2026-12-21",
@@ -267,20 +249,6 @@
     }
   ],
   "movies": {
-    "ANNIE HALL - Diane Keaton por Woody Allen": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_171912&nombre=annie_hall-152977746-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL ESPEJO ROTO - La dama del crimen": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184181&nombre=the_mirror_crack_d_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "LA BELLA DURMIENTE - Pantalla en danza": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184279&nombre=377_sleeping-beauty_res_300.jpg",
       "overview": "La bella durmiente, de David McAllister, regresa para hechizar y cautivar al público una vez más. Con la luminosa partitura de Chaikovski, un vestuario deslumbrante, una maestría artística extraordinaria y una escenografía de ensueño, esta obra promete transportarte a un reino de cuento de hadas en un ballet inolvidable.",
