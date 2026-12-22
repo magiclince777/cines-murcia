@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T15:58:01.554439+00:00",
-  "fromDate": "2026-12-21",
-  "toDate": "2027-01-04",
+  "generatedAt": "2026-12-22T14:29:08.653416+00:00",
+  "fromDate": "2026-12-22",
+  "toDate": "2027-01-05",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "LA BELLA DURMIENTE - Pantalla en danza",
-          "date": "2026-12-21",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53691-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL GENERAL DE LA ROVERE - De Sica",
-          "date": "2026-12-21",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53690-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LA NIÑA DE TUS OJOS - Centenario Azcona",
-          "date": "2026-12-21",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53692-DETALLE_EVENTO"
-        },
         {
           "movie": "¡Qué bello es vivir! - Buzón de sugerencias",
           "date": "2026-12-22",
@@ -249,27 +222,6 @@
     }
   ],
   "movies": {
-    "LA BELLA DURMIENTE - Pantalla en danza": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184279&nombre=377_sleeping-beauty_res_300.jpg",
-      "overview": "La bella durmiente, de David McAllister, regresa para hechizar y cautivar al público una vez más. Con la luminosa partitura de Chaikovski, un vestuario deslumbrante, una maestría artística extraordinaria y una escenografía de ensueño, esta obra promete transportarte a un reino de cuento de hadas en un ballet inolvidable.",
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL GENERAL DE LA ROVERE - De Sica": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184182&nombre=il_generale_della_rovere_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LA NIÑA DE TUS OJOS - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184184&nombre=la_nina_de_tus_ojos_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "¡Qué bello es vivir! - Buzón de sugerencias": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_177053&nombre=it_s_a_wonderful_life-564593017-large_res_300.jpg",
       "overview": null,
@@ -370,6 +322,13 @@
     },
     "E.T. EL EXTRATERRESTRE - Nostalgia ochentera": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184195&nombre=e_t_the_extra_terrestrial_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LA NIÑA DE TUS OJOS - Centenario Azcona": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184184&nombre=la_nina_de_tus_ojos_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
