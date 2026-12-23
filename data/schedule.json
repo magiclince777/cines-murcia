@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T14:29:08.653416+00:00",
-  "fromDate": "2026-12-22",
-  "toDate": "2027-01-05",
+  "generatedAt": "2026-12-23T14:12:33.089813+00:00",
+  "fromDate": "2026-12-23",
+  "toDate": "2027-01-06",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "¡Qué bello es vivir! - Buzón de sugerencias",
-          "date": "2026-12-22",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53693-DETALLE_EVENTO"
-        },
-        {
-          "movie": "CARNE DE FIERAS - Centenario del Lyceum Club Femen...",
-          "date": "2026-12-22",
-          "time": "19:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53694-DETALLE_EVENTO"
-        },
-        {
-          "movie": "TIRANO BANDERAS - Centenario Azcona",
-          "date": "2026-12-22",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53695-DETALLE_EVENTO"
-        },
         {
           "movie": "EL MAL HIJO - Panorama de actualidad",
           "date": "2026-12-23",
@@ -100,6 +73,15 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53699-DETALLE_EVENTO"
+        },
+        {
+          "movie": "UN MONO EN INVIERNO. CLASICOS RECUPERADOS",
+          "date": "2026-12-26",
+          "time": "20:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53750-DETALLE_EVENTO"
         },
         {
           "movie": "JUNGLA DE CRISTAL - Nostalgia ochentera",
@@ -222,27 +204,6 @@
     }
   ],
   "movies": {
-    "¡Qué bello es vivir! - Buzón de sugerencias": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_177053&nombre=it_s_a_wonderful_life-564593017-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "CARNE DE FIERAS - Centenario del Lyceum Club Femen...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184185&nombre=carne_de_fieras_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "TIRANO BANDERAS - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184186&nombre=tirano_banderas_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "EL MAL HIJO - Panorama de actualidad": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184275&nombre=el_mal_hijo_res_300.jpg",
       "overview": null,
@@ -273,6 +234,13 @@
     },
     "LOS CAZAFANTASMA - Nostalgia ochentera": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_165052&nombre=ghostbusters_ghost_busters-295077476-large_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "UN MONO EN INVIERNO. CLASICOS RECUPERADOS": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184294&nombre=un_singe_en_hiver_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
