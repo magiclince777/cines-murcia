@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T14:12:33.089813+00:00",
-  "fromDate": "2026-12-23",
-  "toDate": "2027-01-06",
+  "generatedAt": "2026-12-24T14:14:39.080829+00:00",
+  "fromDate": "2026-12-24",
+  "toDate": "2027-01-07",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "EL MAL HIJO - Panorama de actualidad",
-          "date": "2026-12-23",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53747-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL OTRO - Centenario Youssef Chahine",
-          "date": "2026-12-23",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53696-DETALLE_EVENTO"
-        },
-        {
-          "movie": "PLÁCIDO - Centenario Azcona",
-          "date": "2026-12-23",
-          "time": "20:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53697-DETALLE_EVENTO"
-        },
         {
           "movie": "BIG - Filmo en familia",
           "date": "2026-12-26",
@@ -204,27 +177,6 @@
     }
   ],
   "movies": {
-    "EL MAL HIJO - Panorama de actualidad": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184275&nombre=el_mal_hijo_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL OTRO - Centenario Youssef Chahine": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184187&nombre=l_autre_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "PLÁCIDO - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_176930&nombre=PLACIDO_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "BIG - Filmo en familia": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184188&nombre=big_res_300.jpg",
       "overview": null,
@@ -276,6 +228,13 @@
     },
     "DENTRO DEL LABERINTO - Filmo en familia": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184194&nombre=labyrinth_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "PLÁCIDO - Centenario Azcona": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_176930&nombre=PLACIDO_res_300.jpg",
       "overview": null,
       "vote_average": null,
       "genres": [],
