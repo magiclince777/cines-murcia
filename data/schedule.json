@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T13:50:03.890911+00:00",
-  "fromDate": "2026-12-27",
-  "toDate": "2027-01-10",
+  "generatedAt": "2026-12-28T17:07:07.519554+00:00",
+  "fromDate": "2026-12-28",
+  "toDate": "2027-01-11",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "PRETTY WOMAN - Buzón de sugerencias",
-          "date": "2026-12-27",
-          "time": "18:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53702-DETALLE_EVENTO"
-        },
-        {
-          "movie": "PARÍS QUE DUERME / PARÍS 1900 - Clásicos recuperad...",
-          "date": "2026-12-27",
-          "time": "18:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53703-DETALLE_EVENTO"
-        },
-        {
-          "movie": "RAIN MAN - Nostalgia ochentera",
-          "date": "2026-12-27",
-          "time": "20:00",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53704-DETALLE_EVENTO"
-        },
         {
           "movie": "DENTRO DEL LABERINTO - Filmo en familia",
           "date": "2026-12-28",
@@ -104,7 +77,7 @@
         {
           "movie": "EL PADRINO. PARTE II - Buzón de sugerencias",
           "date": "2026-12-29",
-          "time": "19:00",
+          "time": "19:30",
           "duration": null,
           "rating": "?",
           "sala": "Sala A",
@@ -141,27 +114,6 @@
     }
   ],
   "movies": {
-    "PRETTY WOMAN - Buzón de sugerencias": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184191&nombre=pretty_woman_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "PARÍS QUE DUERME / PARÍS 1900 - Clásicos recuperad...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184192&nombre=paris_1900_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "RAIN MAN - Nostalgia ochentera": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184193&nombre=rain_man_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "DENTRO DEL LABERINTO - Filmo en familia": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184194&nombre=labyrinth_res_300.jpg",
       "overview": null,
