@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T17:07:07.519554+00:00",
-  "fromDate": "2026-12-28",
-  "toDate": "2027-01-11",
+  "generatedAt": "2026-12-29T15:20:02.084008+00:00",
+  "fromDate": "2026-12-29",
+  "toDate": "2027-01-12",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "DENTRO DEL LABERINTO - Filmo en familia",
-          "date": "2026-12-28",
-          "time": "17:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53705-DETALLE_EVENTO"
-        },
-        {
-          "movie": "PLÁCIDO - Centenario Azcona",
-          "date": "2026-12-28",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53706-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL PADRINO - Buzón de sugerencias",
-          "date": "2026-12-28",
-          "time": "19:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53707-DETALLE_EVENTO"
-        },
         {
           "movie": "E.T. EL EXTRATERRESTRE - Nostalgia ochentera",
           "date": "2026-12-29",
@@ -109,32 +82,83 @@
           "rating": "?",
           "sala": "Sala A",
           "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53713-DETALLE_EVENTO"
+        },
+        {
+          "movie": "UNA LARGA AUSENCIA - Clásicos recuperados",
+          "date": "2027-01-02",
+          "time": "18:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53753-DETALLE_EVENTO"
+        },
+        {
+          "movie": "COCOON - Nostalgia ochentera",
+          "date": "2027-01-02",
+          "time": "19:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53754-DETALLE_EVENTO"
+        },
+        {
+          "movie": "MI TÍO DE AMÉRICA - Clásicos recuperados",
+          "date": "2027-01-02",
+          "time": "21:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53755-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LA DECISIÓN DE SOPHIE - Buzón de sugerencias",
+          "date": "2027-01-03",
+          "time": "18:00",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53756-DETALLE_EVENTO"
+        },
+        {
+          "movie": "SEÑORA DOUBTFIRE, PAPÁ DE POR VIDA - Filmo en Fami...",
+          "date": "2027-01-04",
+          "time": "17:30",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53757-DETALLE_EVENTO"
+        },
+        {
+          "movie": "LOS FELINOS - Clásicos recuperados",
+          "date": "2027-01-04",
+          "time": "18:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala B",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53758-DETALLE_EVENTO"
+        },
+        {
+          "movie": "SEPTIEMBRE - Buzón de sugerencias",
+          "date": "2027-01-04",
+          "time": "20:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53759-DETALLE_EVENTO"
+        },
+        {
+          "movie": "MANHATTAN - Ciclo: Diane Keaton",
+          "date": "2027-01-05",
+          "time": "18:45",
+          "duration": null,
+          "rating": "?",
+          "sala": "Sala A",
+          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53760-DETALLE_EVENTO"
         }
       ]
     }
   ],
   "movies": {
-    "DENTRO DEL LABERINTO - Filmo en familia": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184194&nombre=labyrinth_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "PLÁCIDO - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_176930&nombre=PLACIDO_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL PADRINO - Buzón de sugerencias": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_166811&nombre=the_godfather-529853536-large_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "E.T. EL EXTRATERRESTRE - Nostalgia ochentera": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184195&nombre=e_t_the_extra_terrestrial_res_300.jpg",
       "overview": null,
@@ -173,6 +197,62 @@
     "EL PADRINO. PARTE III - Buzón de sugerencias": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184198&nombre=the_godfather_part_iii_res_300.jpg",
       "overview": "( The godfather. Part III; Francis Ford Coppola , 1990) Estados Unidos. 163’. VOSE",
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "UNA LARGA AUSENCIA - Clásicos recuperados": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184300&nombre=une_aussi_longue_absence_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "COCOON - Nostalgia ochentera": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184301&nombre=cocoon_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "MI TÍO DE AMÉRICA - Clásicos recuperados": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184302&nombre=mon_oncle_d_amerique_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LA DECISIÓN DE SOPHIE - Buzón de sugerencias": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184303&nombre=sophie_s_choice_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "SEÑORA DOUBTFIRE, PAPÁ DE POR VIDA - Filmo en Fami...": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183646&nombre=mrs_doubtfire_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "LOS FELINOS - Clásicos recuperados": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184304&nombre=les_felins_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "SEPTIEMBRE - Buzón de sugerencias": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184305&nombre=september_res_300.jpg",
+      "overview": null,
+      "vote_average": null,
+      "genres": [],
+      "year": null
+    },
+    "MANHATTAN - Ciclo: Diane Keaton": {
+      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_152523&nombre=MANHATTAN_res_300.jpg",
+      "overview": null,
       "vote_average": null,
       "genres": [],
       "year": null
