@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T15:20:02.084008+00:00",
-  "fromDate": "2026-12-29",
-  "toDate": "2027-01-12",
+  "generatedAt": "2026-12-30T14:38:06.276632+00:00",
+  "fromDate": "2026-12-30",
+  "toDate": "2027-01-13",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "E.T. EL EXTRATERRESTRE - Nostalgia ochentera",
-          "date": "2026-12-29",
-          "time": "17:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53708-DETALLE_EVENTO"
-        },
-        {
-          "movie": "LA NIÑA DE TUS OJOS - Centenario Azcona",
-          "date": "2026-12-29",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53709-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL PADRINO. PARTE II - Buzón de sugerencias",
-          "date": "2026-12-29",
-          "time": "19:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53710-DETALLE_EVENTO"
-        },
         {
           "movie": "CHARLIE Y LA FÁBRICA DE CHOCOLATE - Filmo en famil...",
           "date": "2026-12-30",
@@ -159,27 +132,6 @@
     }
   ],
   "movies": {
-    "E.T. EL EXTRATERRESTRE - Nostalgia ochentera": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184195&nombre=e_t_the_extra_terrestrial_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "LA NIÑA DE TUS OJOS - Centenario Azcona": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184184&nombre=la_nina_de_tus_ojos_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL PADRINO. PARTE II - Buzón de sugerencias": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184196&nombre=the_godfather_part_ii_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "CHARLIE Y LA FÁBRICA DE CHOCOLATE - Filmo en famil...": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183657&nombre=charlie_and_thejpg_res_300.jpg",
       "overview": "Sinopsis Charlie Bucket (Freddie Highmore), un niño muy bueno de una familia muy pobre, gana un concurso para disfrutar de una visita de un día a la gigantesca fábrica de chocolate del excéntrico Willy Wonka (Johnny Depp) y su equipo de Oompa-Loompas. Cuatro niños más de diferentes partes del mundo lo acompañarán a través de un mundo fantástico y mágico lleno de diferentes sabores.",
