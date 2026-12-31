@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T14:38:06.276632+00:00",
-  "fromDate": "2026-12-30",
-  "toDate": "2027-01-13",
+  "generatedAt": "2026-12-31T14:48:56.910395+00:00",
+  "fromDate": "2026-12-31",
+  "toDate": "2027-01-14",
   "cinemas": [
     {
       "id": "myrtea",
@@ -29,33 +29,6 @@
         "Sala B"
       ],
       "sessions": [
-        {
-          "movie": "CHARLIE Y LA FÁBRICA DE CHOCOLATE - Filmo en famil...",
-          "date": "2026-12-30",
-          "time": "17:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53711-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL HERMANO BASTARDO DE DIOS - Centenario Paco Raba...",
-          "date": "2026-12-30",
-          "time": "18:45",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala B",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53712-DETALLE_EVENTO"
-        },
-        {
-          "movie": "EL PADRINO. PARTE III - Buzón de sugerencias",
-          "date": "2026-12-30",
-          "time": "19:30",
-          "duration": null,
-          "rating": "?",
-          "sala": "Sala A",
-          "url": "https://filmotecamurcia.carm.es/servlet/s.Sl?sit=c,884,m,3610,a,0&r=Portal-53713-DETALLE_EVENTO"
-        },
         {
           "movie": "UNA LARGA AUSENCIA - Clásicos recuperados",
           "date": "2027-01-02",
@@ -132,27 +105,6 @@
     }
   ],
   "movies": {
-    "CHARLIE Y LA FÁBRICA DE CHOCOLATE - Filmo en famil...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_183657&nombre=charlie_and_thejpg_res_300.jpg",
-      "overview": "Sinopsis Charlie Bucket (Freddie Highmore), un niño muy bueno de una familia muy pobre, gana un concurso para disfrutar de una visita de un día a la gigantesca fábrica de chocolate del excéntrico Willy Wonka (Johnny Depp) y su equipo de Oompa-Loompas. Cuatro niños más de diferentes partes del mundo lo acompañarán a través de un mundo fantástico y mágico lleno de diferentes sabores.",
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL HERMANO BASTARDO DE DIOS - Centenario Paco Raba...": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184197&nombre=el_hermano_bastardo_de_dios_res_300.jpg",
-      "overview": null,
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
-    "EL PADRINO. PARTE III - Buzón de sugerencias": {
-      "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184198&nombre=the_godfather_part_iii_res_300.jpg",
-      "overview": "( The godfather. Part III; Francis Ford Coppola , 1990) Estados Unidos. 163’. VOSE",
-      "vote_average": null,
-      "genres": [],
-      "year": null
-    },
     "UNA LARGA AUSENCIA - Clásicos recuperados": {
       "poster": "https://filmotecamurcia.carm.es/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_184300&nombre=une_aussi_longue_absence_res_300.jpg",
       "overview": null,
